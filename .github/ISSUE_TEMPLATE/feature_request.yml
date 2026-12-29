@@ -1,0 +1,15 @@
+name: Idea
+description: Suggest a feature or support for another tool
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: For a new tool, say where it stores its chats if you know.

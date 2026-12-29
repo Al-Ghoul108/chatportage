@@ -1,5 +1,9 @@
 # chatportage
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+[![Release](https://img.shields.io/github/v/release/Al-Ghoul108/chatportage)](https://github.com/Al-Ghoul108/chatportage/releases)
+
 Keep your AI coding chats with you when you change **accounts** or **tools**.
 
 - **Change account.** Claude Desktop keeps a separate Code-tab list for each account, so after switching, your chats, pins, names and forks look lost. `chatportage` keeps the lists the same on all your accounts.
@@ -16,6 +20,8 @@ pipx install git+https://github.com/Al-Ghoul108/chatportage
 ```
 
 `uv tool install git+https://github.com/Al-Ghoul108/chatportage` works too.
+
+**[Usage guide](docs/usage.md)** · [How it works](docs/how-it-works.md) · [Changelog](CHANGELOG.md)
 
 ## Same chats on every account
 

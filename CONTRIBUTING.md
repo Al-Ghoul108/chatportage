@@ -1,5 +1,15 @@
 # Contributing
 
+Bug reports, ideas and pull requests are welcome.
+
+1. Open an issue first for anything bigger than a small fix.
+2. Fork the repository and make your change on a branch.
+3. Run the checks below and open a pull request.
+
+The maintainer reviews every pull request, and nothing is merged without their approval.
+
+## Set up
+
 ```sh
 git clone https://github.com/Al-Ghoul108/chatportage
 cd chatportage
