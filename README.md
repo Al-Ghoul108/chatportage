@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Al-Ghoul108/chatportage/actions/workflows/ci.yml/badge.svg)](https://github.com/Al-Ghoul108/chatportage/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 [![Release](https://img.shields.io/github/v/release/Al-Ghoul108/chatportage)](https://github.com/Al-Ghoul108/chatportage/releases)
 
 Keep your AI coding chats with you when you change **accounts** or **tools**.
@@ -10,7 +10,7 @@ Keep your AI coding chats with you when you change **accounts** or **tools**.
 - **Change account.** Claude Desktop keeps a separate Code-tab list for each account, so after switching, your chats, pins, names and forks look lost. `chatportage` keeps the lists the same on all your accounts.
 - **Change tool.** Start in OpenCode, continue in Antigravity, finish in Claude. `chatportage` reads chats from five tools and hands them to any other.
 
-For Windows, with untested support for macOS and Linux. Python 3.9 or newer, no other dependencies, no network access.
+For Windows, with untested support for macOS and Linux. Python 3.10 or newer, no other dependencies, no network access.
 
 > Unofficial project, not affiliated with Anthropic, OpenAI, Google or OpenCode. Use it only with accounts you own.
 

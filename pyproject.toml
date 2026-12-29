@@ -8,7 +8,7 @@ description = "Keep AI coding chats with you when you change accounts or tools: 
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dynamic = ["version"]
 dependencies = []
 keywords = ["claude", "claude-code", "codex", "opencode", "antigravity", "gemini-cli", "sessions", "handoff"]
@@ -38,7 +38,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 120
-target-version = "py39"
+target-version = "py310"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "C4"]

@@ -4,7 +4,7 @@ Every command has built-in help: `chatportage --help`, `chatportage move --help`
 
 ## Install, update, remove
 
-You need Python 3.9 or newer and [pipx](https://pipx.pypa.io).
+You need Python 3.10 or newer and [pipx](https://pipx.pypa.io).
 
 ```sh
 pipx install git+https://github.com/Al-Ghoul108/chatportage
