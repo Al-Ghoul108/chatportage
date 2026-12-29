@@ -10,7 +10,7 @@ Keep your AI coding chats with you when you change **accounts** or **tools**.
 - **Change account.** Claude Desktop keeps a separate Code-tab list for each account, so after switching, your chats, pins, names and forks look lost. `chatportage` keeps the lists the same on all your accounts.
 - **Change tool.** Start in OpenCode, continue in Antigravity, finish in Claude. `chatportage` reads chats from five tools and hands them to any other.
 
-For Windows, with untested support for macOS and Linux. Python 3.10 or newer, no other dependencies, no network access.
+Runs on Windows, macOS and Linux. Python 3.10 or newer, no other dependencies, no network access.
 
 > Unofficial project, not affiliated with Anthropic, OpenAI, Google or OpenCode. Use it only with accounts you own.
 
@@ -72,7 +72,7 @@ Other tools solve this problem too, and you may prefer one of them (see [Alterna
 
 - Everyone who can use your computer account sees all the synced chats, whichever Claude account is signed in. Don't use it to mix work and personal accounts if your employer forbids that.
 - Resuming a chat from another account can show *"Claude can't use thinking from another organization"*. That is expected: the messages stay, only the hidden reasoning is dropped.
-- It is developed and tested on Windows. The macOS and Linux support is written but not tested yet; reports are welcome.
+- Automated tests pass on Windows, macOS and Linux, but it is used day to day only on Windows so far. Reports from macOS and Linux are welcome.
 - These apps don't document their storage, so an update can break a reader. Please [open an issue](https://github.com/Al-Ghoul108/chatportage/issues) with the app version.
 
 ## Alternatives
