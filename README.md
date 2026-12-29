@@ -1,5 +1,6 @@
 # chatportage
 
+[![CI](https://github.com/Al-Ghoul108/chatportage/actions/workflows/ci.yml/badge.svg)](https://github.com/Al-Ghoul108/chatportage/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 [![Release](https://img.shields.io/github/v/release/Al-Ghoul108/chatportage)](https://github.com/Al-Ghoul108/chatportage/releases)
